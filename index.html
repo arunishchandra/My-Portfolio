@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arunish Chandra | Frontend Developer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #0d0d0d;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 10%;
+            background: #111;
+            border-bottom: 2px solid #ff6600;
+        }
+
+        header h1 {
+            color: #ff6600;
+            font-size: 24px;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 25px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ff6600;
+        }
+
+        .hero {
+            height: 90vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero h2 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .hero span {
+            color: #ff6600;
+        }
+
+        .hero p {
+            max-width: 600px;
+            margin-bottom: 30px;
+            color: #ccc;
+        }
+
+        .btn {
+            padding: 12px 25px;
+            background: #ff6600;
+            color: #000;
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #fff;
+            color: #000;
+        }
+
+        section {
+            padding: 80px 10%;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+            font-size: 32px;
+            color: #ff6600;
+        }
+
+        .about, .skills, .projects {
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .skills-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 20px;
+        }
+
+        .skill-box {
+            background: #1a1a1a;
+            padding: 20px;
+            text-align: center;
+            border-radius: 8px;
+            border: 1px solid #ff6600;
+            transition: 0.3s;
+        }
+
+        .skill-box:hover {
+            background: #ff6600;
+            color: #000;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .project-card {
+            background: #1a1a1a;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #ff6600;
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            background: #ff6600;
+            color: #000;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #111;
+            border-top: 2px solid #ff6600;
+            margin-top: 50px;
+        }
+
+        @media(max-width: 768px) {
+            .hero h2 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Arunish Chandra</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Hello, I'm <span>Arunish Chandra</span></h2>
+    <p>A passionate Frontend Developer skilled in creating responsive and visually appealing websites using HTML and CSS.</p>
+    <a href="#projects" class="btn">View My Work</a>
+</section>
+
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="about">
+        <p>I am a dedicated frontend developer who loves designing modern, responsive, and user-friendly websites. I focus on clean design, structured layouts, and smooth user experience.</p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">My Skills</h2>
+    <div class="skills skills-list">
+        <div class="skill-box">HTML</div>
+        <div class="skill-box">CSS</div>
+        <div class="skill-box">javascript</div>
+        <div class="skill-box">react</div>
+        <div class="skill-box">C</div>
+        <div class="skill-box">C++</div>
+        <div class="skill-box">DSA</div>
+        <div class="skill-box">Python</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">Projects</h2>
+    <div class="projects projects-grid">
+        <div class="project-card">
+            <h3>Myntra Clone</h3>
+            <p>Built a responsive Myntra clone using HTML and CSS, featuring product listings, banners, and a modern e-commerce layout with clean and structured design.</p>
+        </div>
+        <div class="project-card">
+            <h3>Swiggy Clone</h3>
+            <p>Developed a responsive Swiggy clone using only HTML and CSS. Designed a clean UI with food cards, navigation bar, restaurant sections, and modern layout styling</p>
+        </div>
+        <div class="project-card">
+            <h3>Zomato clone</h3>
+            <p>Built a responsive Zomato clone using HTML and CSS only. Designed an attractive homepage with restaurant listings, search section, food categories, and modern UI components</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <div class="about">
+        <a href="arunishchandra719@gmail.com">Email: arunishchandra719@gmail.com</a> <br><br>
+        <a href="https://www.linkedin.com/in/arunishchandra/">LinkedIn: linkedin.com/in/arunishchandra</a>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Arunish Chandra | Frontend Developer</p>
+</footer>
+
+</body>
+</html>
